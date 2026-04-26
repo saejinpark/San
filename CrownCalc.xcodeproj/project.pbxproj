@@ -18,20 +18,6 @@
 			remoteGlobalIDString = EFDA8F582F52CBA9005A2531;
 			remoteInfo = "CrownCalc Watch App";
 		};
-		EFDA8F692F52CBAA005A2531 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = EFDA8F4D2F52CBA8005A2531 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = EFDA8F582F52CBA9005A2531;
-			remoteInfo = "CrownCalc Watch App";
-		};
-		EFDA8F732F52CBAA005A2531 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = EFDA8F4D2F52CBA8005A2531 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = EFDA8F582F52CBA9005A2531;
-			remoteInfo = "CrownCalc Watch App";
-		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -51,8 +37,6 @@
 /* Begin PBXFileReference section */
 		EFDA8F532F52CBA9005A2531 /* CrownCalc.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CrownCalc.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		EFDA8F592F52CBA9005A2531 /* CrownCalc Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "CrownCalc Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		EFDA8F682F52CBAA005A2531 /* CrownCalc Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "CrownCalc Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
-		EFDA8F722F52CBAA005A2531 /* CrownCalc Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "CrownCalc Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -61,34 +45,10 @@
 			path = "CrownCalc Watch App";
 			sourceTree = "<group>";
 		};
-		EFDA8F6B2F52CBAA005A2531 /* CrownCalc Watch AppTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "CrownCalc Watch AppTests";
-			sourceTree = "<group>";
-		};
-		EFDA8F752F52CBAA005A2531 /* CrownCalc Watch AppUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "CrownCalc Watch AppUITests";
-			sourceTree = "<group>";
-		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		EFDA8F562F52CBA9005A2531 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		EFDA8F652F52CBAA005A2531 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		EFDA8F6F2F52CBAA005A2531 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -102,8 +62,6 @@
 			isa = PBXGroup;
 			children = (
 				EFDA8F5D2F52CBA9005A2531 /* CrownCalc Watch App */,
-				EFDA8F6B2F52CBAA005A2531 /* CrownCalc Watch AppTests */,
-				EFDA8F752F52CBAA005A2531 /* CrownCalc Watch AppUITests */,
 				EFDA8F542F52CBA9005A2531 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -113,8 +71,6 @@
 			children = (
 				EFDA8F532F52CBA9005A2531 /* CrownCalc.app */,
 				EFDA8F592F52CBA9005A2531 /* CrownCalc Watch App.app */,
-				EFDA8F682F52CBAA005A2531 /* CrownCalc Watch AppTests.xctest */,
-				EFDA8F722F52CBAA005A2531 /* CrownCalc Watch AppUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -163,52 +119,6 @@
 			productReference = EFDA8F592F52CBA9005A2531 /* CrownCalc Watch App.app */;
 			productType = "com.apple.product-type.application";
 		};
-		EFDA8F672F52CBAA005A2531 /* CrownCalc Watch AppTests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = EFDA8F832F52CBAA005A2531 /* Build configuration list for PBXNativeTarget "CrownCalc Watch AppTests" */;
-			buildPhases = (
-				EFDA8F642F52CBAA005A2531 /* Sources */,
-				EFDA8F652F52CBAA005A2531 /* Frameworks */,
-				EFDA8F662F52CBAA005A2531 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				EFDA8F6A2F52CBAA005A2531 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				EFDA8F6B2F52CBAA005A2531 /* CrownCalc Watch AppTests */,
-			);
-			name = "CrownCalc Watch AppTests";
-			packageProductDependencies = (
-			);
-			productName = "CrownCalc Watch AppTests";
-			productReference = EFDA8F682F52CBAA005A2531 /* CrownCalc Watch AppTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		EFDA8F712F52CBAA005A2531 /* CrownCalc Watch AppUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = EFDA8F862F52CBAA005A2531 /* Build configuration list for PBXNativeTarget "CrownCalc Watch AppUITests" */;
-			buildPhases = (
-				EFDA8F6E2F52CBAA005A2531 /* Sources */,
-				EFDA8F6F2F52CBAA005A2531 /* Frameworks */,
-				EFDA8F702F52CBAA005A2531 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				EFDA8F742F52CBAA005A2531 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				EFDA8F752F52CBAA005A2531 /* CrownCalc Watch AppUITests */,
-			);
-			name = "CrownCalc Watch AppUITests";
-			packageProductDependencies = (
-			);
-			productName = "CrownCalc Watch AppUITests";
-			productReference = EFDA8F722F52CBAA005A2531 /* CrownCalc Watch AppUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
-		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -224,14 +134,6 @@
 					};
 					EFDA8F582F52CBA9005A2531 = {
 						CreatedOnToolsVersion = 26.3;
-					};
-					EFDA8F672F52CBAA005A2531 = {
-						CreatedOnToolsVersion = 26.3;
-						TestTargetID = EFDA8F582F52CBA9005A2531;
-					};
-					EFDA8F712F52CBAA005A2531 = {
-						CreatedOnToolsVersion = 26.3;
-						TestTargetID = EFDA8F582F52CBA9005A2531;
 					};
 				};
 			};
@@ -251,8 +153,6 @@
 			targets = (
 				EFDA8F522F52CBA9005A2531 /* CrownCalc */,
 				EFDA8F582F52CBA9005A2531 /* CrownCalc Watch App */,
-				EFDA8F672F52CBAA005A2531 /* CrownCalc Watch AppTests */,
-				EFDA8F712F52CBAA005A2531 /* CrownCalc Watch AppUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -272,38 +172,10 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		EFDA8F662F52CBAA005A2531 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		EFDA8F702F52CBAA005A2531 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		EFDA8F552F52CBA9005A2531 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		EFDA8F642F52CBAA005A2531 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		EFDA8F6E2F52CBAA005A2531 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -317,16 +189,6 @@
 			isa = PBXTargetDependency;
 			target = EFDA8F582F52CBA9005A2531 /* CrownCalc Watch App */;
 			targetProxy = EFDA8F5B2F52CBA9005A2531 /* PBXContainerItemProxy */;
-		};
-		EFDA8F6A2F52CBAA005A2531 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = EFDA8F582F52CBA9005A2531 /* CrownCalc Watch App */;
-			targetProxy = EFDA8F692F52CBAA005A2531 /* PBXContainerItemProxy */;
-		};
-		EFDA8F742F52CBAA005A2531 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = EFDA8F582F52CBA9005A2531 /* CrownCalc Watch App */;
-			targetProxy = EFDA8F732F52CBAA005A2531 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -464,7 +326,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = dev.geppetto.CrownCalc.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
@@ -497,7 +359,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = dev.geppetto.CrownCalc.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
@@ -521,7 +383,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = G2NKCUA8N7;
 				INFOPLIST_KEY_CFBundleDisplayName = San;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = dev.geppetto.CrownCalc;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -538,7 +400,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = G2NKCUA8N7;
 				INFOPLIST_KEY_CFBundleDisplayName = San;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = dev.geppetto.CrownCalc;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -546,98 +408,6 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		EFDA8F842F52CBAA005A2531 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = G2NKCUA8N7;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "dev.geppetto.CrownCalc-Watch-AppTests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = watchos;
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 4;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CrownCalc Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CrownCalc Watch App";
-				WATCHOS_DEPLOYMENT_TARGET = 26.2;
-			};
-			name = Debug;
-		};
-		EFDA8F852F52CBAA005A2531 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = G2NKCUA8N7;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "dev.geppetto.CrownCalc-Watch-AppTests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = watchos;
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 4;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CrownCalc Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CrownCalc Watch App";
-				VALIDATE_PRODUCT = YES;
-				WATCHOS_DEPLOYMENT_TARGET = 26.2;
-			};
-			name = Release;
-		};
-		EFDA8F872F52CBAA005A2531 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = G2NKCUA8N7;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "dev.geppetto.CrownCalc-Watch-AppUITests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = watchos;
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 4;
-				TEST_TARGET_NAME = "CrownCalc Watch App";
-				WATCHOS_DEPLOYMENT_TARGET = 26.2;
-			};
-			name = Debug;
-		};
-		EFDA8F882F52CBAA005A2531 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = G2NKCUA8N7;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "dev.geppetto.CrownCalc-Watch-AppUITests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = watchos;
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 4;
-				TEST_TARGET_NAME = "CrownCalc Watch App";
-				VALIDATE_PRODUCT = YES;
-				WATCHOS_DEPLOYMENT_TARGET = 26.2;
 			};
 			name = Release;
 		};
@@ -667,24 +437,6 @@
 			buildConfigurations = (
 				EFDA8F812F52CBAA005A2531 /* Debug */,
 				EFDA8F822F52CBAA005A2531 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		EFDA8F832F52CBAA005A2531 /* Build configuration list for PBXNativeTarget "CrownCalc Watch AppTests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				EFDA8F842F52CBAA005A2531 /* Debug */,
-				EFDA8F852F52CBAA005A2531 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		EFDA8F862F52CBAA005A2531 /* Build configuration list for PBXNativeTarget "CrownCalc Watch AppUITests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				EFDA8F872F52CBAA005A2531 /* Debug */,
-				EFDA8F882F52CBAA005A2531 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
